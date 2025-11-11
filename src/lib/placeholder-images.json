@@ -1,0 +1,94 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-3d-bg",
+      "description": "Abstract 3D rendering of a futuristic car silhouette in a dark environment with neon blue lights.",
+      "imageUrl": "https://images.unsplash.com/photo-1511815364177-9e267595a13d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkYXJrJTIwY2FyfGVufDB8fHx8MTc2MjM0Mjk2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dark car"
+    },
+    {
+      "id": "car-porsche-911",
+      "description": "Side profile of a silver Porsche 911 on a winding mountain road.",
+      "imageUrl": "https://images.unsplash.com/photo-1506610654-064fbba4780c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzcG9ydHMlMjBjYXJ8ZW58MHx8fHwxNzYyMjkwNTY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sports car"
+    },
+    {
+      "id": "car-lambo-huracan",
+      "description": "Front view of a bright yellow Lamborghini Huracan on a city street at night.",
+      "imageUrl": "https://images.unsplash.com/photo-1593219535889-7873a100874a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxleG90aWMlMjBjYXJ8ZW58MHx8fHwxNzYyMjUyNzU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "exotic car"
+    },
+    {
+      "id": "car-tesla-model-s",
+      "description": "A white Tesla Model S Plaid charging in a futuristic garage.",
+      "imageUrl": "https://images.unsplash.com/photo-1617886322009-e02db73a70ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxlbGVjdHJpYyUyMGNhcnxlbnwwfHx8fDE3NjIyNjAyMjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "electric car"
+    },
+    {
+      "id": "car-mercedes-g-class",
+      "description": "A black Mercedes-Benz G-Class SUV parked in a rugged, off-road environment.",
+      "imageUrl": "https://images.unsplash.com/photo-1758217209786-95458c5d30a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsdXh1cnklMjBzdXZ8ZW58MHx8fHwxNzYyMjU1MTI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "luxury suv"
+    },
+    {
+      "id": "car-bmw-m5",
+      "description": "A blue BMW M5 Competition speeding on a race track.",
+      "imageUrl": "https://images.unsplash.com/photo-1722088386522-7cafb8a7e234?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzZWRhbiUyMGNhcnxlbnwwfHx8fDE3NjIyNzk1MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sedan car"
+    },
+    {
+      "id": "car-audi-r8",
+      "description": "A red Audi R8 Spyder with its top down, parked by the coast at sunset.",
+      "imageUrl": "https://images.unsplash.com/photo-1631391019993-8f32d74b2888?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb252ZXJ0aWJsZSUyMGNhcnxlbnwwfHx8fDE3NjIzNDI5Njd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "convertible car"
+    },
+    {
+      "id": "car-tesla-cybertruck",
+      "description": "A Tesla Cybertruck in a desert landscape.",
+      "imageUrl": "https://images.unsplash.com/photo-1714538692974-aee30c8595e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZWxlY3RyaWMlMjB0cnVja3xlbnwwfHx8fDE3NjIzNDI5NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "electric truck"
+    },
+    {
+      "id": "car-bmw-x7",
+      "description": "A dark grey BMW X7 SUV in a forest.",
+      "imageUrl": "https://images.unsplash.com/photo-1631001094341-4b3620054481?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmYW1pbHklMjBzdXZ8ZW58MHx8fHwxNzYyMzA3MjUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "family suv"
+    },
+    {
+      "id": "testimonial-alex",
+      "description": "Portrait of Alex Johnson, a smiling man in his 30s.",
+      "imageUrl": "https://images.unsplash.com/photo-1568602471122-7832951cc4c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjIzMzEzMTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "testimonial-samantha",
+      "description": "Portrait of Samantha Carter, a professional woman in her 40s.",
+      "imageUrl": "https://images.unsplash.com/photo-1610655507808-a59293f4e332?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2MjMzOTU2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "testimonial-michael",
+      "description": "Portrait of Michael Chen, a young man in his late 20s.",
+      "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjIyODA1NDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "testimonial-emily",
+      "description": "Portrait of Emily Rodriguez smiling.",
+      "imageUrl": "https://images.unsplash.com/photo-1630939687530-241d630735df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c21pbGluZyUyMHdvbWFufGVufDB8fHx8MTc2MjMzMTcyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smiling woman"
+    },
+    {
+      "id": "locations-map",
+      "description": "A stylized, dark-themed map of a city showing various points of interest.",
+      "imageUrl": "https://images.unsplash.com/photo-1612180768390-46457708e4de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkYXJrJTIwbWFwfGVufDB8fHx8MTc2MjI4NjcxOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dark map"
+    },
+    {
+      "id": "about-parallax-bg",
+      "description": "An abstract, dark background with moving lines of light suggesting speed and motion.",
+      "imageUrl": "https://images.unsplash.com/photo-1566410824233-a8011929225c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YWJzdHJhY3QlMjBkYXJrfGVufDB8fHx8MTc2MjMxMjc2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract dark"
+    }
+  ]
+}
